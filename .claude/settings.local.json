@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(php artisan:*)",
+      "Bash(php -v:*)",
+      "Bash(php -i:*)",
+      "Bash(findstr:*)",
+      "WebSearch",
+      "Bash(nul)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
